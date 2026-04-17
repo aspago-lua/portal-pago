@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Baris ini yang akan memaksa Tailwind membaca klik tombol manual Anda */
+@custom-variant dark (&:where(.dark, .dark *));
